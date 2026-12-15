@@ -10,3 +10,8 @@ CODEOWNERS @GoogleCloudPlatform/blueprint-solutions
 .github/CODEOWNERS @GoogleCloudPlatform/blueprint-solutions
 docs/CODEOWNERS @GoogleCloudPlatform/blueprint-solutions
 
+# SRE are owners of build, dependency and infrastructure files
+/*.tf                  @mpb-com/sre
+/modules/              @mpb-com/sre
+/Makefile              @mpb-com/sre
+/.github/renovate.json @mpb-com/sre
